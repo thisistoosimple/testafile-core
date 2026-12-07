@@ -2,10 +2,11 @@
 
 NOTE : IL RESTE DES TESTS A FAIRE PENDANT LA SEMAINE POUR VOIR SI CA FONCTIONNE BIEN, NORMALEMENT OUI MAIS JE TE DIRAIS QUAND CA SERA SUR A 100%.
 
+
 Amuse-toi bien, tout est expliqué clairement.
 Lis bien tout et n'oublie pas de tout faire depuis un autre compte que le tiens.
 Si quelque chose marche pas alors que les tests sont finis, dis-le moi.
-
+Le bon dossier, c'est "test a file". L'autre c'est un test que j'ai pas réussi à enlever ;-;
 
 
  COMMENT TÉLÉCHARGER UN DÉPÔT GITHUB ET EXÉCUTER UN FICHIER - POWERSHELL
