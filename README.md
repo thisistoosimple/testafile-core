@@ -7,9 +7,9 @@ Lis bien tout et n'oublie pas de tout faire depuis un autre compte que le tiens.
 Si quelque chose marche pas alors que les tests sont finis, dis-le moi.
 
 
-====================================================================
+
  COMMENT TÉLÉCHARGER UN DÉPÔT GITHUB ET EXÉCUTER UN FICHIER - POWERSHELL
-====================================================================
+
 
 1. OBJECTIF
 Les deux commandes ci-dessous téléchargent un dépôt GitHub entier
@@ -97,62 +97,102 @@ e) Vous voulez aussi tout l'historique des versions
 - À modifier : l'URL du dépôt, le dossier d'enregistrement, le
   fichier à exécuter, le nom de la branche (CAS 2).
 
-====================================================================
+
 Tree du repo :
-====================================================================
+
 
   test a file/
 ├── README.txt
-├── commandes modules python.txt
-├── Modules/
-│   ├── Python/
-│   │   ├── solfinale.py          distance.py    galtier.py
-│   │   ├── Maitre.py             play_sound.py  open_img.py
-│   │   ├── download_module.py    Reader.py      cle_usb_retire.py
-│   │   ├── commande_read.txt
-│   │   ├── pique-nique.mp3  zombie.mp3  chainsaw.mp3  cheese.mp3  pipe.mp3
-│   └── VBS/
-│       ├── pow_commande.vbs      pow_commande_general.vbs      HideMaster.vbs
-└── Rubber Ducky/
-    ├── traducteur.py             boogie.py      script_en_ducky.txt
-    ├── v2/ (duckycode.txt + inject.bin)
-    └── v just powershell/ (duckycode.txt + inject.bin)
 
-====================================================================
+├── commandes modules python.txt
+
+├── Modules/
+
+│   ├── Python/
+
+│   │   ├── solfinale.py          distance.py    galtier.py
+
+│   │   ├── Maitre.py             play_sound.py  open_img.py
+
+│   │   ├── download_module.py    Reader.py      cle_usb_retire.py
+
+│   │   ├── commande_read.txt
+
+│   │   ├── pique-nique.mp3  zombie.mp3  chainsaw.mp3  cheese.mp3  pipe.mp3
+
+│   └── VBS/
+
+│       ├── pow_commande.vbs      pow_commande_general.vbs      HideMaster.vbs
+
+└── Rubber Ducky/
+
+    ├── traducteur.py             boogie.py      script_en_ducky.txt
+    
+    ├── v2/ (duckycode.txt + inject.bin)
+    
+    └── v just powershell/ (duckycode.txt + inject.bin)
+    
+
+
 DESCRIPTION DE CHAQUE FICHIER
-====================================================================
+
 
 Légende : ESSENTIEL = la chaîne du virus ne fonctionne pas sans lui
           UTILE     = à garder si cette fonctionnalité est utilisée
           RESSOURCE = fichier de données utilisé par le code
 
-N°  Fichier                                       Catégorie  Taille (o)  Rôle                                                 
-  ----------------------------------------------------------------------------------------------------------------------------------
- 1  README.txt                                    RESSOURCE      2 825  Guide du pack nettoyé
- 2  commandes modules python.txt                  ESSENTIEL        993  Notes d'install/lancement/arrêt (kill switch)
- 3  Modules/Python/solfinale.py                   ESSENTIEL      1 310  Orchestrateur principal chronométré (~30 min)
- 4  Modules/Python/Maitre.py                      ESSENTIEL      6 212  Gel entrées, fermeture fenêtres, frappe texte, URLs
- 5  Modules/Python/play_sound.py                  ESSENTIEL      9 971  Moteur audio + verrouillage du volume
- 6  Modules/Python/open_img.py                    ESSENTIEL      4 527  Moteur d'images plein écran
- 7  Modules/Python/download_module.py             ESSENTIEL      3 956  Installe 12 paquets pip en versions fixes
- 8  Modules/Python/Reader.py                      ESSENTIEL      2 111  Exécuteur de commandes à distance (file d'attente)
- 9  Modules/Python/commande_read.txt              RESSOURCE          0  Placeholder vide — file d'attente des commandes
-10  Modules/Python/pique-nique.mp3                RESSOURCE  2 141 457  Cache du son final « pique-nique » (134 s)
-11  Modules/Python/zombie.mp3                     RESSOURCE  1 739 381  Cache du son « zombie » (5 s → 12,6 s)
-12  Modules/Python/chainsaw.mp3                   RESSOURCE    483 831  Cache du son « chainsaw » (tronçonneuse)
-13  Modules/Python/cheese.mp3                     RESSOURCE     35 361  Cache du son « cheese » (3 s)
-14  Modules/Python/pipe.mp3                       RESSOURCE     45 392  Cache du son « pipe » (usage manuel uniquement)
-15  Modules/Python/distance.py                    UTILE            341  Point d'entrée du mode contrôle à distance
-16  Modules/Python/galtier.py                     UTILE            912  Orchestrateur agressif (~1 h d'exécution)
-17  Modules/Python/cle_usb_retire.py              UTILE            454  Utilitaire : popup au retrait de la clé USB
-18  Modules/VBS/pow_commande.vbs                  ESSENTIEL        386  Lance solfinale.py en fenêtre cachée
-19  Modules/VBS/pow_commande_general.vbs          UTILE            263  Modèle de commande PowerShell cachée
-20  Modules/VBS/HideMaster.vbs                    UTILE          2 290  Masquage récursif de fichiers (cassé — à corriger)
-21  Rubber Ducky/traducteur.py                    UTILE          1 817  Convertisseur .py vers Ducky Script
-22  Rubber Ducky/boogie.py                        UTILE            627  Dropper : télécharge et lance depuis Google Drive
-23  Rubber Ducky/script_en_ducky.txt              UTILE          1 083  Version Ducky Script de boogie.py
-24  Rubber Ducky/v2/duckycode.txt                 UTILE          1 471  Payload v2 auto-complet (Notepad vers PowerShell ISE)
-25  Rubber Ducky/v2/inject.bin                    RESSOURCE      1 628  Payload v2 compilé — à copier sur le Ducky
-26  Rubber Ducky/v just powershell/duckycode.txt  UTILE            205  Payload minimal : lance solfinale.py caché
-27  Rubber Ducky/v just powershell/inject.bin     RESSOURCE        272  Payload minimal compilé — à copier sur le Ducky
+ 1  README.txt                                    RESSOURCE         Guide du pack nettoyé
+ 
+ 2  commandes modules python.txt                  ESSENTIEL         Notes d'install/lancement/arrêt (kill switch)
+ 
+ 3  Modules/Python/solfinale.py                   ESSENTIEL         Orchestrateur principal chronométré (~30 min)
+ 
+ 4  Modules/Python/Maitre.py                      ESSENTIEL         Gel entrées, fermeture fenêtres, frappe texte, URLs
+ 
+ 5  Modules/Python/play_sound.py                  ESSENTIEL         Moteur audio + verrouillage du volume
+ 
+ 6  Modules/Python/open_img.py                    ESSENTIEL         Moteur d'images plein écran
+ 
+ 7  Modules/Python/download_module.py             ESSENTIEL         Installe 12 paquets pip en versions fixes
+ 
+ 8  Modules/Python/Reader.py                      ESSENTIEL         Exécuteur de commandes à distance (file d'attente)
+ 
+ 9  Modules/Python/commande_read.txt              RESSOURCE         Placeholder vide — file d'attente des commandes
+ 
+10  Modules/Python/pique-nique.mp3                RESSOURCE         Cache du son final « pique-nique » (134 s)
+
+11  Modules/Python/zombie.mp3                     RESSOURCE         Cache du son « zombie » (5 s → 12,6 s)
+
+12  Modules/Python/chainsaw.mp3                   RESSOURCE         Cache du son « chainsaw » (tronçonneuse)
+
+13  Modules/Python/cheese.mp3                     RESSOURCE         Cache du son « cheese » (3 s)
+
+14  Modules/Python/pipe.mp3                       RESSOURCE         Cache du son « pipe » (usage manuel uniquement)
+
+15  Modules/Python/distance.py                    UTILE             Point d'entrée du mode contrôle à distance
+
+16  Modules/Python/galtier.py                     UTILE             Orchestrateur agressif (~1 h d'exécution)
+
+17  Modules/Python/cle_usb_retire.py              UTILE             Utilitaire : popup au retrait de la clé USB
+
+18  Modules/VBS/pow_commande.vbs                  ESSENTIEL         Lance solfinale.py en fenêtre cachée
+
+19  Modules/VBS/pow_commande_general.vbs          UTILE             Modèle de commande PowerShell cachée
+
+20  Modules/VBS/HideMaster.vbs                    UTILE             Masquage récursif de fichiers (cassé — à corriger)
+
+21  Rubber Ducky/traducteur.py                    UTILE             Convertisseur .py vers Ducky Script
+
+22  Rubber Ducky/boogie.py                        UTILE             Dropper : télécharge et lance depuis Google Drive
+
+23  Rubber Ducky/script_en_ducky.txt              UTILE             Version Ducky Script de boogie.py
+
+24  Rubber Ducky/v2/duckycode.txt                 UTILE             Payload v2 auto-complet (Notepad vers PowerShell ISE)
+
+25  Rubber Ducky/v2/inject.bin                    RESSOURCE         Payload v2 compilé — à copier sur le Ducky
+
+26  Rubber Ducky/v just powershell/duckycode.txt  UTILE             Payload minimal : lance solfinale.py caché
+
+27  Rubber Ducky/v just powershell/inject.bin     RESSOURCE         Payload minimal compilé — à copier sur le Ducky
+
   ----------------------------------------------------------------------------------------------------------------------------------
