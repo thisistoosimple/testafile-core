@@ -5,9 +5,10 @@ NOTE : IL RESTE DES TESTS A FAIRE PENDANT LA SEMAINE POUR VOIR SI CA FONCTIONNE 
 AUTRE NOTE : LES ORDIS VONT POSSIBLEMENT EMPÊCHER LE TÉLÉCHARGEMENT DU REPO PARCE QUE C'EST CONSIDÉRÉ COMME UN VIRUS, JE VAIS TROUVER UN TRUC POUR PAS QUE ÇA LE FASSE.
 
 Amuse-toi bien, tout est expliqué clairement.
-Lis bien tout et n'oublie pas de tout faire depuis un autre compte que le tiens.
+Lis bien tout le doc, tout est expliqué dedans.
 Si quelque chose marche pas alors que les tests sont finis, dis-le moi.
 Le bon dossier, c'est "test a file". L'autre c'est un test que j'ai pas réussi à enlever ;-;
+Je suis pas responsable si tu fais des bêtises avec au cas où.
 
 
  COMMENT TÉLÉCHARGER UN DÉPÔT GITHUB ET EXÉCUTER UN FICHIER - POWERSHELL
