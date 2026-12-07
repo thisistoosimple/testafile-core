@@ -29,8 +29,8 @@ Fermer programme commandes
 
 Powershell : 
 		Stop-Process -name powershell_ise  
-		Stop-Process -name notepade
+		Stop-Process -name notepad
 
 CMD :
 	taskkill /IM powershell_ise.exe
-	taskkill /IM notepade.exe
+	taskkill /IM notepad.exe
