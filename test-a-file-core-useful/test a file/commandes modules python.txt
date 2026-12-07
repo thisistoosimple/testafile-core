@@ -1,0 +1,36 @@
+Installer module python commandes
+
+python -m pip install --upgrade pip --user
+python -m pip install --upgrade requests --user
+python -m pip install --upgrade comtypes --user 
+python -m pip install --upgrade pycaw --user
+
+pour le son
+
+python -m pip install --upgrade pynput--user
+python -m pip install --upgrade pycaw --user
+python -m pip install --upgrade moviepy--user
+python -m pip install --upgrade python-vlc --user
+python -m pip install --upgrade pycaw --user
+python -m pip install --upgrade comtypes --user 
+
+"D:\LeProjet\example\Modules\Python\tout.py"
+
+lancer script python commandes
+
+
+Start-Process python.exe -ArgumentList "path\file.py" -WindowStyle hidden
+Ou la version qui ne marche pas bien
+Start-Process -NoNewWindow -FilePath"python" -ArgumentList "path\file.py"
+
+
+
+Fermer programme commandes
+
+Powershell : 
+		Stop-Process -name powershell_ise  
+		Stop-Process -name notepade
+
+CMD :
+	taskkill /IM powershell_ise.exe
+	taskkill /IM notepade.exe

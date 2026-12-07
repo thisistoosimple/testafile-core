@@ -1,0 +1,12 @@
+DELAY 1000
+CTRL ESC
+DELAY 200
+STRING powershell ise
+DELAY 200
+ENTER
+DELAY 5000
+CTRL d
+DELAY 1000
+STRING Start-Process python.exe -ArgumentList "J:\cache\c\solfinale.py" -WindowStyle hidden
+DELAY 800
+ENTER
